@@ -1,0 +1,65 @@
+{
+  "list_students": {
+    "caller_id": "P001",
+    "role": "parent",
+    "args": {
+      "name": "Ishaan"
+    }
+  },
+  "get_roadmap": {
+    "caller_id": "ST001",
+    "role": "teen",
+    "args": {
+      "student_id": "ST001"
+    }
+  },
+  "list_sessions": {
+    "caller_id": "ST001",
+    "role": "teen",
+    "args": {
+      "student_id": "ST001",
+      "status": "upcoming"
+    }
+  },
+  "get_progress": {
+    "caller_id": "P012",
+    "role": "parent",
+    "args": {
+      "student_id": "ST012",
+      "from": "2026-11-01",
+      "to": "2026-12-21"
+    }
+  },
+  "search_faqs": {
+    "caller_id": "ST004",
+    "role": "teen",
+    "args": {
+      "query": "how long is a mentor session"
+    }
+  },
+  "reschedule_session": {
+    "caller_id": "P014",
+    "role": "parent",
+    "args": {
+      "session_id": "S005",
+      "new_datetime": "2026-12-28T17:30:00+05:30"
+    }
+  },
+  "escalate_to_coach": {
+    "caller_id": "P009",
+    "role": "parent",
+    "args": {
+      "student_id": "ST009",
+      "reason": "mentor_change",
+      "summary": "Please discuss a mentor change."
+    }
+  },
+  "log_feedback": {
+    "caller_id": "ST010",
+    "role": "teen",
+    "args": {
+      "student_id": "ST010",
+      "text": "The session was helpful."
+    }
+  }
+}

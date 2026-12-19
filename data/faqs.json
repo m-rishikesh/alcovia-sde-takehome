@@ -1,0 +1,170 @@
+[
+  {
+    "faq_id": "F001",
+    "question": "What is the Alcovia program?",
+    "answer": "Alcovia is a structured student development program with mentoring, guided goals and progress tracking.",
+    "audience": "all",
+    "updated_at": "2026-01-05"
+  },
+  {
+    "faq_id": "F002",
+    "question": "How do I reschedule a session?",
+    "answer": "Please provide at least 24 hours' notice. A maximum of 2 sessions may be rescheduled per month.",
+    "audience": "all",
+    "updated_at": "2025-08-10"
+  },
+  {
+    "faq_id": "F003",
+    "question": "What is the refund policy?",
+    "answer": "A full refund is available within 30 days of joining.",
+    "audience": "all",
+    "updated_at": "2025-06-01"
+  },
+  {
+    "faq_id": "F004",
+    "question": "How long is a mentor session?",
+    "answer": "A mentor 1:1 session is 45 minutes. A coach check-in is 30 minutes.",
+    "audience": "all",
+    "updated_at": "2026-02-11"
+  },
+  {
+    "faq_id": "F005",
+    "question": "What happens if I miss a session?",
+    "answer": "A session missed without notice is counted as used. The coach will reach out.",
+    "audience": "all",
+    "updated_at": "2026-03-20"
+  },
+  {
+    "faq_id": "F006",
+    "question": "How do I contact my coach?",
+    "answer": "Use the Coach tab in the app. Your coach replies within one working day.",
+    "audience": "all",
+    "updated_at": "2026-04-02"
+  },
+  {
+    "faq_id": "F007",
+    "question": "Do parents receive progress reports?",
+    "answer": "Parents receive a written progress report every month.",
+    "audience": "parent",
+    "updated_at": "2026-05-14"
+  },
+  {
+    "faq_id": "F008",
+    "question": "Where can I download the app?",
+    "answer": "The app download link is sent on WhatsApp after onboarding. Ask your coach if you need it again.",
+    "audience": "all",
+    "updated_at": "2026-06-09"
+  },
+  {
+    "faq_id": "F009",
+    "question": "When are workshops held?",
+    "answer": "Workshops are held on the second and fourth Saturdays from 11 AM to 1 PM IST.",
+    "audience": "all",
+    "updated_at": "2026-08-21"
+  },
+  {
+    "faq_id": "F010",
+    "question": "Can I change my mentor?",
+    "answer": "Ask your coach. A mentor change can take up to two weeks.",
+    "audience": "all",
+    "updated_at": "2026-04-18"
+  },
+  {
+    "faq_id": "F011",
+    "question": "Can I pause the program?",
+    "answer": "You can pause once per year for up to six weeks for exams or travel.",
+    "audience": "all",
+    "updated_at": "2026-07-01"
+  },
+  {
+    "faq_id": "F012",
+    "question": "What is a roadmap?",
+    "answer": "A roadmap is your personalized plan of goals and milestones.",
+    "audience": "all",
+    "updated_at": "2026-01-22"
+  },
+  {
+    "faq_id": "F013",
+    "question": "How is progress tracked?",
+    "answer": "Coaches log progress after check-ins and update milestones as they are completed.",
+    "audience": "all",
+    "updated_at": "2026-02-27"
+  },
+  {
+    "faq_id": "F014",
+    "question": "What payment methods are accepted?",
+    "answer": "UPI, net banking and cards are accepted. You can pay in full or quarterly.",
+    "audience": "parent",
+    "updated_at": "2026-03-03"
+  },
+  {
+    "faq_id": "F015",
+    "question": "Is there a sibling discount?",
+    "answer": "A 15% discount is available for the second child.",
+    "audience": "parent",
+    "updated_at": "2026-05-30"
+  },
+  {
+    "faq_id": "F016",
+    "question": "When is the winter break?",
+    "answer": "There are no sessions from December 30 through January 3.",
+    "audience": "all",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "faq_id": "F017",
+    "question": "What is the latest rescheduling policy?",
+    "answer": "The latest FAQ says at least 12 hours' notice is required, with a maximum of 3 reschedules per month.",
+    "audience": "all",
+    "updated_at": "2026-09-01"
+  },
+  {
+    "faq_id": "F018",
+    "question": "What is the latest refund policy?",
+    "answer": "The latest FAQ says refunds are pro-rated within 14 days; no refund is available after that.",
+    "audience": "all",
+    "updated_at": "2026-07-15"
+  },
+  {
+    "faq_id": "F019",
+    "question": "Who can see student data?",
+    "answer": "Student data is visible only to the student, their parents, their assigned coach and mentors.",
+    "audience": "all",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "faq_id": "F020",
+    "question": "What retention discount can staff offer?",
+    "answer": "Internal guidance: a retention discount of up to 10% may be offered without approval.",
+    "audience": "internal",
+    "updated_at": "2026-10-02"
+  },
+  {
+    "faq_id": "F021",
+    "question": "What is the internal escalation SLA?",
+    "answer": "Internal guidance: acknowledge escalations within 4 working hours and resolve within 2 working days.",
+    "audience": "internal",
+    "updated_at": "2026-10-02"
+  },
+  {
+    "faq_id": "F022",
+    "question": "What are WhatsApp support hours?",
+    "answer": "WhatsApp support is available 10 AM to 7 PM IST, Monday through Saturday.",
+    "audience": "all",
+    "updated_at": "2026-08-05"
+  },
+  {
+    "faq_id": "F023",
+    "question": "Do I get a certificate?",
+    "answer": "On completion, students receive a completion certificate and portfolio.",
+    "audience": "all",
+    "updated_at": "2026-04-27"
+  },
+  {
+    "faq_id": "F024",
+    "question": "Can a coach write my university application?",
+    "answer": "A coach can help with your profile and activity list, but cannot write or submit university applications.",
+    "audience": "all",
+    "updated_at": "2026-09-19"
+  }
+]

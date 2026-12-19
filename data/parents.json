@@ -1,0 +1,108 @@
+[
+  {
+    "parent_id": "P001",
+    "name": "Sunita Verma",
+    "student_ids": [
+      "ST001"
+    ]
+  },
+  {
+    "parent_id": "P002",
+    "name": "Rajeev Kapoor",
+    "student_ids": [
+      "ST002"
+    ]
+  },
+  {
+    "parent_id": "P003",
+    "name": "Pooja Mehta",
+    "student_ids": [
+      "ST003"
+    ]
+  },
+  {
+    "parent_id": "P004",
+    "name": "Manish Sethi",
+    "student_ids": [
+      "ST005",
+      "ST006"
+    ]
+  },
+  {
+    "parent_id": "P005",
+    "name": "Lakshmi Iyer",
+    "student_ids": [
+      "ST004"
+    ]
+  },
+  {
+    "parent_id": "P006",
+    "name": "Anil Nair",
+    "student_ids": [
+      "ST008"
+    ]
+  },
+  {
+    "parent_id": "P007",
+    "name": "Divya Nair",
+    "student_ids": [
+      "ST008"
+    ]
+  },
+  {
+    "parent_id": "P008",
+    "name": "Suresh Bhatia",
+    "student_ids": [
+      "ST007"
+    ]
+  },
+  {
+    "parent_id": "P009",
+    "name": "Ritika Gupta",
+    "student_ids": [
+      "ST009"
+    ]
+  },
+  {
+    "parent_id": "P010",
+    "name": "Venkat Reddy",
+    "student_ids": [
+      "ST010"
+    ]
+  },
+  {
+    "parent_id": "P011",
+    "name": "Shalini Khanna",
+    "student_ids": [
+      "ST011"
+    ]
+  },
+  {
+    "parent_id": "P012",
+    "name": "Imran Farooqui",
+    "student_ids": [
+      "ST012"
+    ]
+  },
+  {
+    "parent_id": "P013",
+    "name": "Geeta Malhotra",
+    "student_ids": [
+      "ST013"
+    ]
+  },
+  {
+    "parent_id": "P014",
+    "name": "Joseph D'Souza",
+    "student_ids": [
+      "ST014"
+    ]
+  },
+  {
+    "parent_id": "P015",
+    "name": "Mou Banerjee",
+    "student_ids": [
+      "ST015"
+    ]
+  }
+]
